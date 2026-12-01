@@ -22,8 +22,8 @@ Every capstone meets all seven.
 3. **At least one load-bearing generative-AI component** inside the system: one AI call that does
    work your code cannot, with a guard on its output and one documented case where you challenged
    or corrected it. The route is Purdue GenAI Studio's free API
-   ([RCAC guide](https://www.rcac.purdue.edu/knowledge/genaistudio/api)); RCAC supports access,
-   not the teaching team. If the API fails, the documented manual protocol is admissible: the
+   ([RCAC guide](https://docs.rcac.purdue.edu/services/genai/api/); if the link breaks, search
+   for it with Google); RCAC supports access, not the teaching team. If the API fails, the documented manual protocol is admissible: the
    exact prompt, the pasted output and your validation of it. The access route never changes the
    scoring standard.
 4. **One Locked Changed-Input Record**, end to end: your AI-off prediction, committed to GitHub
