@@ -34,7 +34,8 @@ missing evidence if the graders find it instead.
 
 1. README-only cold run reaches the named visible output.
 2. Memo, videos, validation record, and output agree on the action and the material numbers.
-3. All video links open without owner credentials; transcripts are enabled and corrected.
+3. The three videos are YouTube links, not video files. Every link opens without owner
+   credentials; transcripts are enabled and corrected.
 4. The manifest's fourteen rows resolve, including the launch-post draft and the
    AI-component pointer.
 5. Your README, memo, each video and the launch-post draft open with the AI announcement and
